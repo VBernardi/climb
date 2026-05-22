@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bgkwjywttvo7l"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k6all"]
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k6all"]
+size = Vector3(0.9589844, 0.9111328, 0.22460938)
+
+[node name="grip" type="Node3D" unique_id=694169269 groups=["prise"]]
+
+[node name="CSGTorus3D" type="CSGTorus3D" parent="." unique_id=1771121256]
+transform = Transform3D(0.4759124, 3.92437e-09, 0.15332119, 0.15332119, -2.4979194e-08, -0.4759124, 3.92437e-09, 0.5, -2.4979194e-08, 0, 0, 0)
+sides = 5
+ring_sides = 3
+
+[node name="yellowcircle" type="CSGTorus3D" parent="." unique_id=1333581763]
+transform = Transform3D(0.43126127, 3.004665e-09, 0.25300935, 0.25300935, -1.105939e-08, -0.43126127, 3.004665e-09, 0.5, -1.105939e-08, 0, 0, 0)
+visible = false
+inner_radius = 1.1207942
+outer_radius = 1.4091073
+sides = 6
+ring_sides = 3
+smooth_faces = false
+material = SubResource("StandardMaterial3D_k6all")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1834883774 groups=["prise"]]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1833925386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.044433594, 0)
+shape = SubResource("BoxShape3D_k6all")
+
+[node name="center" type="Marker3D" parent="." unique_id=388630232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0724994, -0.5764956)

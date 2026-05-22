@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://doa35ogh8enhy"]
+
+[ext_resource type="Script" uid="uid://b5vkrlvug3rlc" path="res://scripts/bord.gd" id="1_y4r5b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iyxfd"]
+size = Vector3(19, 1, 1)
+
+[node name="bord" type="Node3D" unique_id=1309813043]
+script = ExtResource("1_y4r5b")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1709824649]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2074173663]
+shape = SubResource("BoxShape3D_iyxfd")
+
+[node name="grab" type="Marker3D" parent="." unique_id=1201473423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -1.011245)
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="grab" unique_id=237630177]
+visible = false
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]

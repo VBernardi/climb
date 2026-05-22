@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bhqudfixefudt"]
+
+[ext_resource type="Script" uid="uid://bdqx0qx5q147" path="res://scripts/player.gd" id="1_3vyb7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u8vuu"]
+size = Vector3(0.6230469, 1.8208008, 0.63305664)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3vyb7"]
+size = Vector3(0.97094727, 0.8144531, 8.150818)
+
+[node name="Player" type="CharacterBody3D" unique_id=219675862 groups=["player"]]
+script = ExtResource("1_3vyb7")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=865419118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+size = Vector3(0.5986328, 1, 0.6230469)
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="CSGBox3D" unique_id=481561226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96608925, 0)
+radius = 0.34794354
+radial_segments = 6
+rings = 5
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=704927304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("BoxShape3D_u8vuu")
+
+[node name="arm" type="Node3D" parent="." unique_id=400369090]
+
+[node name="Camera3D" type="Camera3D" parent="arm" unique_id=755136596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3889866, 4.7753296)
+
+[node name="RayCast3D" type="RayCast3D" parent="arm" unique_id=763338360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.387962, 3.4189875)
+target_position = Vector3(0, 0, -8)
+
+[node name="Area3D" type="Area3D" parent="arm" unique_id=1095626091]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="arm/Area3D" unique_id=2009719932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.341694, 0.11453247)
+shape = SubResource("BoxShape3D_3vyb7")
+
+[connection signal="body_entered" from="arm/Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="arm/Area3D" to="." method="_on_area_3d_body_exited"]

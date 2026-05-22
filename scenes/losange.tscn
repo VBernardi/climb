@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://e5yvn4lcat3v"]
+
+[ext_resource type="Script" uid="uid://57npxjst4ry0" path="res://scripts/losange.gd" id="1_6jchk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1lmgl"]
+size = Vector3(0.6230469, 1.8208008, 0.63305664)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6jchk"]
+size = Vector3(2.703125, 2.369629, 1.9410095)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_6jchk"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[node name="losange" type="CharacterBody3D" unique_id=1107937221]
+script = ExtResource("1_6jchk")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=884505050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+size = Vector3(0.5986328, 1, 0.6230469)
+
+[node name="CSGTorus3D" type="CSGTorus3D" parent="CSGBox3D" unique_id=245354493]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.94493365, 0)
+inner_radius = 0.22255921
+outer_radius = 0.41786483
+sides = 4
+ring_sides = 5
+smooth_faces = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=734344296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("BoxShape3D_1lmgl")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1702558877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.465)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1354728365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68481445, 0.4705048)
+shape = SubResource("BoxShape3D_6jchk")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1696886066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013798118, 2.4421644, 0)
+billboard = 1
+texture = SubResource("ViewportTexture_6jchk")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=1078420453]
+size = Vector2i(321, 114)
+
+[node name="Label" type="Label" parent="Sprite3D/SubViewport" unique_id=313906027]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.5
+offset_right = 65.5
+offset_bottom = 42.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 25
+text = "SALUT"
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]
