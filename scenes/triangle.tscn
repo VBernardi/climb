@@ -1,0 +1,268 @@
+[gd_scene format=3 uid="uid://cpuubauricbhl"]
+
+[ext_resource type="Script" uid="uid://pvkuliel2fvc" path="res://scripts/triangle.gd" id="1_yqcrn"]
+[ext_resource type="AudioStream" uid="uid://dn7nag0kl636b" path="res://audio/trumpet_climb-consolidated.wav" id="2_h7xi0"]
+[ext_resource type="AudioStream" uid="uid://cb6rv0m5s5pfx" path="res://audio/trumpet_looping.wav" id="3_l0nj1"]
+[ext_resource type="AudioStream" uid="uid://cyyln1jule3m" path="res://audio/trumpet_climb_v2.wav" id="3_u1wel"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u1wel"]
+albedo_color = Color(0.7014294, 0.89949584, 0.6725629, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l0nj1"]
+albedo_color = Color(0.9385919, 0.77722293, 0.89505154, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1lmgl"]
+size = Vector3(0.6230469, 1.8208008, 0.63305664)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6jchk"]
+size = Vector3(2.703125, 2.369629, 3.208786)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_6jchk"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[sub_resource type="Animation" id="Animation_h7xi0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0.5, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("body/head:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0.94493365, 0.013040304)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("body/head:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1.0518682, 1.557461, 1.569446)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("instrument:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-5.9604645e-08, 0.77330387, 0.8935999)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("instrument:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.18580775, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_yqcrn"]
+resource_name = "musique"
+length = 8.066667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0.18322456, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("body/head:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.56666666, 1.0333333, 1.57, 2.0333333, 2.5333333, 3, 3.5333333, 4.016667, 4.516667, 4.99, 5.54, 6.0333333, 6.5416665, 6.98, 7.5316663, 8.033334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0.94493365, 0.15923059), Vector3(0.017458702, 0.9440726, 0.15923059), Vector3(0.033203952, 0.94179904, 0.15923059), Vector3(0.017458702, 0.9440726, 0.15923059), Vector3(0, 0.94493365, 0.15923059), Vector3(-0.019848397, 0.94382, 0.15923059), Vector3(-0.04016585, 0.9403275, 0.15923059), Vector3(-0.019848397, 0.94382, 0.15923059), Vector3(0, 0.94493365, 0.15923059), Vector3(0, 0.9668946, 0.17067748), Vector3(0, 0.99513805, 0.18815899), Vector3(0, 0.9668946, 0.17067748), Vector3(0, 0.94493365, 0.15923059), Vector3(0, 0.9003104, 0.1408402), Vector3(0, 0.85417783, 0.12853253), Vector3(0, 0.9003104, 0.1408402), Vector3(0, 0.94493365, 0.15923059)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("body/head:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.55333334, 1.0333333, 1.5666667, 2.0333333, 2.5333333, 3, 3.5333333, 4.016667, 4.516667, 4.99, 5.54, 6.0333333, 6.5416665, 6.98, 7.5316663, 8.033334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.9879885, 2.0535316, 2.131346), Vector3(1.0734177, 2.135857, 2.2272277), Vector3(1.1466671, 2.2405834, 2.344042), Vector3(1.0734177, 2.135857, 2.2272277), Vector3(0.9879885, 2.0535316, 2.131346), Vector3(0.8869471, 1.9871045, 2.0490577), Vector3(0.77945274, 1.9381853, 1.9830647), Vector3(0.8869471, 1.9871045, 2.0490577), Vector3(0.9879885, 2.0535316, 2.131346), Vector3(0.9577049, 2.1308966, 2.22492), Vector3(0.9110697, 2.221149, 2.33721), Vector3(0.9577049, 2.1308966, 2.22492), Vector3(0.9879885, 2.0535316, 2.131346), Vector3(1.0338156, 1.8787503, 1.9253277), Vector3(1.0558432, 1.6781303, 1.6939354), Vector3(1.0338156, 1.8787503, 1.9253277), Vector3(0.9879885, 2.0535316, 2.131346)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("instrument:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.55333334, 1.0333333, 1.5666667, 2.0333333, 2.5333333, 3, 3.5333333, 4.016667, 4.516667, 4.99, 5.54, 6.0333333, 6.5416665, 6.98, 7.5316663, 8.033334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-5.9604645e-08, 0.77330387, 0.8935999), Vector3(-0.017458761, 0.7741649, 0.8935999), Vector3(-0.03320401, 0.7764385, 0.8935999), Vector3(-0.017458761, 0.7741649, 0.8935999), Vector3(-5.9604645e-08, 0.77330387, 0.8935999), Vector3(0.019848337, 0.7744176, 0.8935999), Vector3(0.040165782, 0.77791, 0.8935999), Vector3(0.019848337, 0.7744176, 0.8935999), Vector3(-5.9604645e-08, 0.77330387, 0.8935999), Vector3(-5.9604645e-08, 0.7513429, 0.88215303), Vector3(-5.9604645e-08, 0.7230995, 0.8646715), Vector3(-5.9604645e-08, 0.7513429, 0.88215303), Vector3(-5.9604645e-08, 0.77330387, 0.8935999), Vector3(-5.9604645e-08, 0.8179272, 0.9119903), Vector3(-5.9604645e-08, 0.86405975, 0.924298), Vector3(-5.9604645e-08, 0.8179272, 0.9119903), Vector3(-5.9604645e-08, 0.77330387, 0.8935999)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("instrument:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.56666666, 1.0333333, 1.5666667, 2.0333333, 2.5116665, 3, 3.52, 4.01, 4.516667, 4.99, 5.54, 6.02, 6.53, 6.98, 7.52, 8.02),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.18580775, 0, 0), Vector3(0.18489556, -0.01849459, -0.10027346), Vector3(0.18248783, -0.035163578, -0.19146891), Vector3(0.18489556, -0.01849459, -0.10027346), Vector3(0.18580775, 0, 0), Vector3(0.18462797, 0.021025373, 0.11404904), Vector3(0.18092996, 0.04252822, 0.23221733), Vector3(0.18462797, 0.021025373, 0.11404904), Vector3(0.18580775, 0, 0), Vector3(0.24654521, 0, 0), Vector3(0.32802323, 0, 0), Vector3(0.24654521, 0, 0), Vector3(0.18580775, 0, 0), Vector3(0.06738714, 0, 0), Vector3(-0.049812924, 0, 0), Vector3(0.06738714, 0, 0), Vector3(0.18580775, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_h7xi0"]
+_data = {
+&"RESET": SubResource("Animation_h7xi0"),
+&"musique": SubResource("Animation_yqcrn")
+}
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_u1wel"]
+radius = 10.388051
+
+[node name="triangle" type="CharacterBody3D" unique_id=1107937221]
+script = ExtResource("1_yqcrn")
+
+[node name="body" type="CSGBox3D" parent="." unique_id=884505050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+size = Vector3(0.5986328, 1, 0.6230469)
+material = SubResource("StandardMaterial3D_u1wel")
+
+[node name="head" type="CSGTorus3D" parent="body" unique_id=245354493]
+transform = Transform3D(0.868291, -0.012162406, 0.49590567, 0.49594906, 0.0006697094, -0.86835146, 0.010229133, 0.999925, 0.0066134445, 0, 0.94493365, 0.013040304)
+inner_radius = 0.22255921
+outer_radius = 0.41786483
+sides = 3
+ring_sides = 5
+smooth_faces = false
+material = SubResource("StandardMaterial3D_l0nj1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=734344296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("BoxShape3D_1lmgl")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1702558877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.465)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1354728365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68481445, 1.104393)
+shape = SubResource("BoxShape3D_6jchk")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1696886066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013798118, 2.4421644, 0)
+billboard = 1
+texture = SubResource("ViewportTexture_6jchk")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=1078420453]
+size = Vector2i(321, 114)
+
+[node name="Label" type="Label" parent="Sprite3D/SubViewport" unique_id=313906027]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.5
+offset_right = 65.5
+offset_bottom = 42.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 25
+text = "HEY "
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2141986037]
+libraries/ = SubResource("AnimationLibrary_h7xi0")
+
+[node name="instrument" type="CSGBox3D" parent="." unique_id=2113256260]
+transform = Transform3D(1, 0, 0, 0, 0.98278725, -0.18474042, 0, 0.18474042, 0.9827873, -5.9604645e-08, 0.77330387, 0.8935999)
+visible = false
+size = Vector3(0.095947266, 0.13256836, 0.74902344)
+
+[node name="CSGTorus3D" type="CSGTorus3D" parent="instrument" unique_id=874818615]
+transform = Transform3D(0.8668097, -2.1796208e-08, -0.49863905, -0.49863905, -3.7889457e-08, -0.8668097, 0, 1, -4.371139e-08, 0, 0, 0.3619628)
+inner_radius = 0.059160225
+outer_radius = 0.16934617
+sides = 3
+ring_sides = 5
+smooth_faces = false
+
+[node name="CSGBox3D" type="CSGBox3D" parent="instrument" unique_id=1180586342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06642127, 0.023217559)
+size = Vector3(0.018554688, 0.1015625, 0.01977539)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="instrument" unique_id=32793463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06642127, -0.03347063)
+size = Vector3(0.018554688, 0.1015625, 0.01977539)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="instrument" unique_id=815726767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06642127, -0.086610675)
+size = Vector3(0.018554688, 0.1015625, 0.01977539)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="instrument" unique_id=1526890162]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, -0.99999994, 0, 0.99999994, -4.3711385e-08, 0, 0.044667125, -0.40590036)
+size = Vector3(0.018554688, 0.06738281, 0.011474609)
+
+[node name="CSGTorus3D2" type="CSGTorus3D" parent="instrument" unique_id=1310038433]
+transform = Transform3D(0.8676787, -2.1730044e-08, -0.4971255, -0.4971255, -3.792744e-08, -0.8676787, -1.3869235e-15, 1, -4.371139e-08, 0, 0.039811015, -0.44437587)
+inner_radius = 0.008307285
+outer_radius = 0.03455508
+sides = 3
+ring_sides = 5
+smooth_faces = false
+
+[node name="audio" type="AudioStreamPlayer3D" parent="." unique_id=1066545049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.67709076, 0.7542454)
+stream = ExtResource("2_h7xi0")
+volume_db = -3.0
+unit_size = 4.0
+max_db = 2.0
+
+[node name="audio_loop" type="AudioStreamPlayer3D" parent="." unique_id=278288362]
+stream = ExtResource("3_l0nj1")
+
+[node name="audiov2" type="AudioStreamPlayer3D" parent="." unique_id=953076009]
+stream = ExtResource("3_u1wel")
+
+[node name="AreaSpeed" type="Area3D" parent="." unique_id=1697380519]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AreaSpeed" unique_id=1852104752]
+shape = SubResource("SphereShape3D_u1wel")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]
+[connection signal="body_entered" from="AreaSpeed" to="." method="_on_area_speed_body_entered"]

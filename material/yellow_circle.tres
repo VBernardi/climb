@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c1ems0kh0l5xj"]
+
+[ext_resource type="Texture2D" uid="uid://dism0wbdo47wn" path="res://img/test2/cin60137.jpg" id="1_fbpt3"]
+
+[resource]
+albedo_color = Color(0.71976084, 0.59458405, 7.70092e-07, 1)
+albedo_texture = ExtResource("1_fbpt3")
+emission_enabled = true
+emission = Color(0.72156864, 0.59607846, 0, 1)
+emission_energy_multiplier = 0.5
+uv1_scale = Vector3(0.405, 0.405, 0.405)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 68.59343
+texture_filter = 0

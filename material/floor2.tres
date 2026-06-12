@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b2j601srsx5wc"]
+
+[ext_resource type="Texture2D" uid="uid://car0nchilt12t" path="res://img/test1/BRICK02.png" id="1_irras"]
+
+[resource]
+albedo_color = Color(1.4559553e-06, 0.1052657, 0.34288117, 1)
+albedo_texture = ExtResource("1_irras")
+uv1_scale = Vector3(8.12, 8.12, 8.12)
+texture_filter = 0

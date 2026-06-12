@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bpkgkk2w8kc3i"]
+
+[ext_resource type="Texture2D" uid="uid://cx60hreeoysyk" path="res://material/firework_explosion.tres" id="1_17npe"]
+[ext_resource type="AudioStream" uid="uid://c20pdp36r7l4u" path="res://audio/firework.mp3" id="2_nfeox"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_3oo6d"]
+spread = 180.0
+initial_velocity_max = 3.0
+gravity = Vector3(0, -8, 0)
+color_ramp = ExtResource("1_17npe")
+hue_variation_min = -2.2351742e-08
+hue_variation_max = 0.09999997
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iff28"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+vertex_color_use_as_albedo = true
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_17npe"]
+material = SubResource("StandardMaterial3D_iff28")
+size = Vector2(4, 4)
+
+[node name="explosion" type="Node3D" unique_id=1862363262]
+
+[node name="explosion" type="GPUParticles3D" parent="." unique_id=2068575186]
+amount = 500
+lifetime = 3.0
+explosiveness = 0.95
+process_material = SubResource("ParticleProcessMaterial_3oo6d")
+draw_pass_1 = SubResource("QuadMesh_17npe")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=2019492918]
+stream = ExtResource("2_nfeox")
+volume_db = 25.0
+pitch_scale = 0.8
+autoplay = true

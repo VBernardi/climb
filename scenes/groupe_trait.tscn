@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bs231yvc4b661"]
+
+[ext_resource type="PackedScene" uid="uid://bfmvw4m17rkrl" path="res://scenes/trait.tscn" id="1_k4iyh"]
+[ext_resource type="Script" uid="uid://bn7rwaxw8por0" path="res://scripts/trait.gd" id="1_q4uiw"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_q4uiw"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_uu3x2"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_7urkn"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_mxecj"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q4uiw"]
+size = Vector3(10.013123, 2.4766846, 3.7326736)
+
+[node name="groupe_trait" type="Node3D" unique_id=1957925498]
+script = ExtResource("1_q4uiw")
+
+[node name="trait" parent="." unique_id=1107937221 instance=ExtResource("1_k4iyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31202078, 0, 0.067442656)
+
+[node name="Sprite3D" parent="trait" index="2" unique_id=1696886066]
+texture = SubResource("ViewportTexture_q4uiw")
+
+[node name="trait2" parent="." unique_id=1994449276 instance=ExtResource("1_k4iyh")]
+transform = Transform3D(0.97714585, 0, -0.21256994, 0, 1, 0, 0.21256994, 0, 0.97714585, 3.6573424, 4.7683716e-07, -0.046420336)
+
+[node name="Sprite3D" parent="trait2" index="2" unique_id=1696886066]
+texture = SubResource("ViewportTexture_uu3x2")
+
+[node name="trait3" parent="." unique_id=235078413 instance=ExtResource("1_k4iyh")]
+transform = Transform3D(0.89667195, 0, 0.44269565, 0, 1, 0, -0.44269565, 0, 0.89667195, -1.8729463, 4.7683716e-07, -0.46429348)
+
+[node name="Sprite3D" parent="trait3" index="2" unique_id=1696886066]
+texture = SubResource("ViewportTexture_7urkn")
+
+[node name="trait4" parent="." unique_id=1410836413 instance=ExtResource("1_k4iyh")]
+transform = Transform3D(0.85094863, 0, 0.5252489, 0, 1, 0, -0.5252489, 0, 0.85094863, -3.4376912, 4.7683716e-07, 0.12911129)
+
+[node name="Sprite3D" parent="trait4" index="2" unique_id=1696886066]
+texture = SubResource("ViewportTexture_mxecj")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=897156382]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=140277826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31414413, 1.2383423, -1.2841835)
+shape = SubResource("BoxShape3D_q4uiw")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]
+
+[editable path="trait"]
+[editable path="trait2"]
+[editable path="trait3"]
+[editable path="trait4"]

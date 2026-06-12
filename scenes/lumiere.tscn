@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://cn31ll403wek7"]
+
+[ext_resource type="Script" uid="uid://bw1j1uj8juksd" path="res://scripts/lumiere.gd" id="1_txd6v"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_txd6v"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cp4dy"]
+albedo_color = Color(0.8849934, 0.82368433, 0.41175652, 1)
+emission_enabled = true
+emission = Color(0.8862745, 0.8235294, 0.4117647, 1)
+
+[node name="lumiere" type="Node3D" unique_id=1374344404]
+script = ExtResource("1_txd6v")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=741045227]
+size = Vector3(2.4216309, 1.4375, 1)
+material = SubResource("StandardMaterial3D_txd6v")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1727698109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.2878852)
+size = Vector3(1.6311035, 0.9404297, 1)
+material = SubResource("StandardMaterial3D_cp4dy")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="CSGBox3D2" unique_id=1767451397]
+transform = Transform3D(1, 0, 0, 0, -0.85841423, 0.512957, 0, -0.512957, -0.85841423, 0, 0, 0)
+light_color = Color(0.8862745, 0.8235294, 0.4117647, 1)
+light_energy = 9.256
+light_size = 1.0
+light_specular = 8.574
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 13.660495
+
+[node name="Timer" type="Timer" parent="." unique_id=1482044142]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

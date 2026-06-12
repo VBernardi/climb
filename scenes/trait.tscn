@@ -1,0 +1,69 @@
+[gd_scene format=4 uid="uid://bfmvw4m17rkrl"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gp8gj"]
+albedo_color = Color(0.31978893, 0.18210915, 0.0443608, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ciwp"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_gp8gj"]
+lightmap_size_hint = Vector2i(54, 58)
+_surfaces = [{
+"aabb": AABB(-0.2993164, -0.5, -0.31152344, 0.5986328, 1, 0.6230469),
+"attribute_data": PackedByteArray("AACAPwAAgD8cxzE/3dNIPwAAgD8AAAAA2kvoPt3TSD8AAAAAAAAAANpL6D6fRtg+AACAPwAAgD8cxzE/Ccu9PgAAgD8AAAAAHMcxP8s9DTwAAAAAAAAAANpL6D7LPQ08AACAPwAAgD8AAEA/fBohPwAAgD8AAAAAL6F9P3waIT8AAAAAAAAAAC+hfT+We1o/AAAAAAAAgD8cxzE/n0bYPgAAgD8AAIA/JrQXPPc0Aj8AAIA/AAAAABPayz73NAI/AAAAAAAAAAAT2ss+uaeRPgAAAAAAAAAAL6F9P7HcEz8AAAAAAACAPwAAQD+x3BM/AACAPwAAgD8AAEA/LPe0PgAAAAAAAIA/2kvoPgnLvT4AAAAAAAAAACa0FzxHWG4+AAAAAAAAgD8mtBc8yz0NPAAAgD8AAIA/E9rLPss9DTwAAAAAAACAPwAAQD+We1o/AAAAAAAAgD8mtBc8uaeRPgAAgD8AAAAAE9rLPkdYbj4AAIA/AAAAAC+hfT8s97Q+"),
+"format": 34359742519,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAwAEAAUABgAHAAgAAgAJAAAACgALAAwADQAOAA8ABQAQAAMAEQASABMACAAUAAYADAAVAAoAEwAWABEADwAXAA0A"),
+"material": SubResource("StandardMaterial3D_gp8gj"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AECZvgAAAL8AgJ8+AECZvgAAAL8AgJ++AECZvgAAAD8AgJ++AECZvgAAAD8AgJ++AECZvgAAAL8AgJ++AECZPgAAAL8AgJ++AECZPgAAAL8AgJ++AECZvgAAAL8AgJ++AECZvgAAAL8AgJ8+AECZvgAAAD8AgJ8+AECZvgAAAL8AgJ8+AECZvgAAAD8AgJ8+AECZPgAAAD8AgJ8+AECZPgAAAD8AgJ8+AECZvgAAAD8AgJ8+AECZvgAAAD8AgJ++AECZPgAAAD8AgJ++AECZPgAAAD8AgJ8+AECZPgAAAD8AgJ++AECZPgAAAL8AgJ++AECZPgAAAL8AgJ8+AECZPgAAAL8AgJ8+AECZPgAAAL8AgJ8+AECZPgAAAD8AgJ++AAAAgP9//n8AAACA/3/+fwAAAID/f/5//////wAA/z//////AAD/P/////8AAP8/AIAAAP//AAAAgAAA//8AAACAAAD//wAAAAAAgP9//n//f/9/AAD/P/9//38AAP8//3//fwAA/z8AgP////8AAACA/////wAAAID/////AAD/////AAD/P///AID/f/5///8AgP9//n///wCA/3/+fwCAAAD//wAA/3//fwAA/z///wCA/3/+fwCA/////wAA")
+}, {
+"aabb": AABB(-0.3701172, 0.73209155, 0.14889835, 0.7402344, 0.34034705, 0.21661665),
+"attribute_data": PackedByteArray("AACAPwAAgD8AAEA/Cct9PwAAgD8AAAAAAABAP2G5Zz8AAAAAAAAAAKuqaj9huWc/AAAAAAAAgD+rqmo/Cct9PwAAgD8AAIA/HMcxP08jbD8AAIA/AAAAANFewj5PI2w/AAAAAAAAAADRXsI+qBFWPwAAgD8AAIA/AABAP8s9DTwAAIA/AAAAAKuqaj/LPQ08AAAAAAAAAACrqmo/lnuaPgAAgD8AAIA/Ce2lPiMsNz8AAIA/AAAAAAntpT7Ccg8/AAAAAAAAAAAmtBc8wnIPPwAAAAAAAAAACe2lPpZ7Wj8AAAAAAACAPya0FzyWe1o/AACAPwAAgD8mtBc87mlEPwAAAAAAAIA/HMcxP6gRVj8AAAAAAACAPya0FzwjLDc/AAAAAAAAgD8AAEA/lnuaPgAAgD8AAAAACe2lPu5pRD8AAIA/AACAP+slND5huWc/AACAPwAAAADtJTQ+Cct9PwAAAAAAAAAAJrQXPAnLfT8AAAAAAACAPya0FzxhuWc/"),
+"format": 34359742519,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABwAIAAkACgALAAwADQAOAA8ABgAQAAQADAARAAoACQASAAcADwATAA0AFAAVABYAFgAXABQA"),
+"material": SubResource("StandardMaterial3D_4ciwp"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AIC9vlpqOz+9ao4+AIC9vujzRD/PeBg+AIC9vqtFiT/m7HE+AIC9vuSAhD/IJLs+AIC9PujzRD/PeBg+AIC9vujzRD/PeBg+AIC9vlpqOz+9ao4+AIC9vqtFiT/m7HE+AIC9vujzRD/PeBg+AIC9PujzRD/PeBg+AIC9vlpqOz+9ao4+AIC9vuSAhD/IJLs+AIC9PuSAhD/IJLs+AIC9PuSAhD/IJLs+AIC9vuSAhD/IJLs+AIC9vqtFiT/m7HE+AIC9PlpqOz+9ao4+AIC9PlpqOz+9ao4+AIC9PqtFiT/m7HE+AIC9PqtFiT/m7HE+AIC9PujzRD/PeBg+AIC9PlpqOz+9ao4+AIC9PuSAhD/IJLs+AIC9PqtFiT/m7HE+AAAAgKKc/n8AAACAopz+fwAAAICinP5/AAAAgKKc/n+inAAAW+MAAKKcAABb4wAAopwAAFvjAABb4///AAD/P1vj//8AAP8/W+P//wAA/z//f1xjAAD/P/9/XGMAAP8//39cYwAA/z//f1vjW+MAAP9/W+Nb4wAA/39b41vjAACinAAAW+MAAP9/XGMAAP8/W+P//wAA/z//f1vjW+MAAP//AICinP5///8AgKKc/n///wCAopz+f///AICinP5/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1lmgl"]
+size = Vector3(0.6230469, 1.8208008, 0.63305664)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_6jchk"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[node name="trait" type="CharacterBody3D" unique_id=1107937221]
+
+[node name="CSGBox3D" type="MeshInstance3D" parent="." unique_id=2053801765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("ArrayMesh_gp8gj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=734344296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("BoxShape3D_1lmgl")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1696886066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013798118, 2.4421644, 0)
+billboard = 1
+texture = SubResource("ViewportTexture_6jchk")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=1078420453]
+size = Vector2i(321, 114)
+
+[node name="Label" type="Label" parent="Sprite3D/SubViewport" unique_id=313906027]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.5
+offset_right = 65.5
+offset_bottom = 42.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 25
+text = "TROP NUL"

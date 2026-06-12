@@ -1,0 +1,2979 @@
+[gd_scene format=3 uid="uid://bhtlga3snhhid"]
+
+[ext_resource type="Texture2D" uid="uid://buvwo0lfy8tt4" path="res://img/test2/BUILD122.png" id="1_2jj31"]
+[ext_resource type="Texture2D" uid="uid://di0mc2rwlqd1t" path="res://img/test2/BUILD141(1).png" id="2_drx7m"]
+[ext_resource type="Texture2D" uid="uid://f3i04mfoovrw" path="res://img/test2/BUILD032.png" id="3_8uhr2"]
+[ext_resource type="Texture2D" uid="uid://cla0yqg1l4jgc" path="res://img/test2/BUILD112.png" id="4_3br4m"]
+[ext_resource type="Texture2D" uid="uid://c5bpofcgaghql" path="res://img/test2/BUILD128.png" id="5_4lp1f"]
+[ext_resource type="Texture2D" uid="uid://cy5fosea4ejdc" path="res://img/test2/BUILD131.png" id="6_07bxp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q8eg3"]
+albedo_texture = ExtResource("1_2jj31")
+
+[sub_resource type="QuadMesh" id="QuadMesh_obbxu"]
+size = Vector2(300, 300)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hlin5"]
+albedo_texture = ExtResource("2_drx7m")
+uv1_offset = Vector3(0.15, 0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hyhbb"]
+albedo_texture = ExtResource("2_drx7m")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7b0s"]
+albedo_texture = ExtResource("3_8uhr2")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dqb0a"]
+albedo_texture = ExtResource("3_8uhr2")
+uv1_offset = Vector3(0, 0.335, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_agolw"]
+albedo_texture = ExtResource("4_3br4m")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yles7"]
+albedo_texture = ExtResource("5_4lp1f")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ibljb"]
+albedo_texture = ExtResource("4_3br4m")
+uv1_offset = Vector3(0.345, 0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8y5tq"]
+albedo_texture = ExtResource("6_07bxp")
+uv1_scale = Vector3(0.74, 0.74, 0.74)
+uv1_offset = Vector3(0.325, 0, 0)
+
+[sub_resource type="QuadMesh" id="QuadMesh_k0m58"]
+size = Vector2(200, 300)
+
+[node name="city" type="MultiMeshInstance3D" unique_id=2038282954]
+
+[node name="GlassGroup" type="MultiMeshInstance3D" parent="." unique_id=1072182329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -237, 0)
+
+[node name="GlassBuilding" type="MultiMeshInstance3D" parent="GlassGroup" unique_id=1271965005]
+transform = Transform3D(0.770947, 0, 0.6368995, 0, 1, 0, -0.6368995, 0, 0.770947, -1155, 686, -160)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=181089646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=896385408]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=580114159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=2065857580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=1280961900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=567362084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=680854082]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup/GlassBuilding/Cote" unique_id=334516778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding/Cote" unique_id=1832729955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding/Cote" unique_id=267477910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding/Cote" unique_id=1811046261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=1787846656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=1007536085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=1337826671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=1203753861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=1779861500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=1527988666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup/GlassBuilding" unique_id=1626056964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup/GlassBuilding/Cote2" unique_id=470356136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding/Cote2" unique_id=1109839742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding/Cote2" unique_id=1537576076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding/Cote2" unique_id=555069083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding2" type="MultiMeshInstance3D" parent="GlassGroup" unique_id=403682519]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -107, 686, -1309)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=638441223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=1050500348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=708925158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=2043374179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=161150469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=1300666331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=956993639]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2/Cote" unique_id=521977639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2/Cote" unique_id=1197548562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2/Cote" unique_id=1409624392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2/Cote" unique_id=1618258911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=2080766006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=1131327746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=833274915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=2131554691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=637916013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=2064221188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup/GlassBuilding2" unique_id=1300099389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2/Cote2" unique_id=410211129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2/Cote2" unique_id=1836933496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2/Cote2" unique_id=392190172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding2/Cote2" unique_id=1133264114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding3" type="MultiMeshInstance3D" parent="GlassGroup" unique_id=343498076]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -2438, 686, 553)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=1414775534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=1167726212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=2059068259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=914924673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=344240249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=1363716217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=63279092]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3/Cote" unique_id=1624427977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3/Cote" unique_id=1721195252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3/Cote" unique_id=2092324552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3/Cote" unique_id=245250392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=977511471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=310650765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=1689951886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=279377475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=641782937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=2101135472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup/GlassBuilding3" unique_id=586316985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3/Cote2" unique_id=1704079308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3/Cote2" unique_id=2085522258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3/Cote2" unique_id=83466662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding3/Cote2" unique_id=837211846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding4" type="MultiMeshInstance3D" parent="GlassGroup" unique_id=150552318]
+transform = Transform3D(0.70710677, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.70710677, -3210, 686, 1457)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=2069271421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=327766282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=515713512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1122827344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1077284572]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=504276340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1857320762]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4/Cote" unique_id=721150053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4/Cote" unique_id=856421285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4/Cote" unique_id=565122295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4/Cote" unique_id=963611876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1932096611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1228072814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1390892950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1158037404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1777000128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=637664298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup/GlassBuilding4" unique_id=1788739441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4/Cote2" unique_id=2002754702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4/Cote2" unique_id=1497589333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4/Cote2" unique_id=1672366395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup/GlassBuilding4/Cote2" unique_id=1817838562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassGroup2" type="MultiMeshInstance3D" parent="." unique_id=167704238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -551, 1105, -993)
+
+[node name="GlassBuilding" type="MultiMeshInstance3D" parent="GlassGroup2" unique_id=1829414022]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -1206, 799, -83)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=1997541470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=74647756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=862958035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=629161354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=900168361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=150602956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=1795718701]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding/Cote" unique_id=1809999322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding/Cote" unique_id=305889731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding/Cote" unique_id=692558433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding/Cote" unique_id=325884595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=1773289124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=1688403731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=1007623811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=342576711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=1221091360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=1591440932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup2/GlassBuilding" unique_id=722635345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding/Cote2" unique_id=53448009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding/Cote2" unique_id=805472300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding/Cote2" unique_id=2042413795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding/Cote2" unique_id=839191218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding2" type="MultiMeshInstance3D" parent="GlassGroup2" unique_id=440564672]
+transform = Transform3D(0.70710677, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.70710677, -183, 776, -1213)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=327271382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=1822569008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=1009599885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=684502561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=796880105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=1941650391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=1486959030]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2/Cote" unique_id=200853247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2/Cote" unique_id=1757714460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2/Cote" unique_id=434838855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2/Cote" unique_id=1804934006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=57137230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=1757309062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=966957354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=65493078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=779488994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=469250613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup2/GlassBuilding2" unique_id=1016196035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2/Cote2" unique_id=1581541100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2/Cote2" unique_id=651081788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2/Cote2" unique_id=1973336287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding2/Cote2" unique_id=1697574000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding3" type="MultiMeshInstance3D" parent="GlassGroup2" unique_id=1629966201]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -2438, 686, 553)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=621831945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=1740051336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=540738370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=1820682333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=1183341028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=1426457621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=174686465]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3/Cote" unique_id=1020068081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3/Cote" unique_id=1701544756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3/Cote" unique_id=1218555485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3/Cote" unique_id=1014774127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=2022258367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=2119159787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=1870264984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=745752422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=1563029919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=1673546672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup2/GlassBuilding3" unique_id=1017423264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3/Cote2" unique_id=1616808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3/Cote2" unique_id=1400952789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3/Cote2" unique_id=530625477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding3/Cote2" unique_id=509547463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding4" type="MultiMeshInstance3D" parent="GlassGroup2" unique_id=1702975830]
+transform = Transform3D(0.70710677, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.70710677, -3210, 567, 1548)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=629755632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=899104367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=1371855601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=159249895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=287765231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=519675222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=602671143]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4/Cote" unique_id=1325267421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4/Cote" unique_id=972108382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4/Cote" unique_id=1341175974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4/Cote" unique_id=2147261477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=180683711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=870425376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=1503311026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=1367204547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=886264412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=2049049479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup2/GlassBuilding4" unique_id=1762004300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4/Cote2" unique_id=59373618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4/Cote2" unique_id=1420874493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4/Cote2" unique_id=834744706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup2/GlassBuilding4/Cote2" unique_id=545750460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassGroup3" type="MultiMeshInstance3D" parent="." unique_id=41426762]
+transform = Transform3D(0.75662994, 0, 0.65384334, 0, 1, 0, -0.65384334, 0, 0.75662994, -3388.5244, -236.99976, 3574.94)
+
+[node name="GlassBuilding" type="MultiMeshInstance3D" parent="GlassGroup3" unique_id=1867514021]
+transform = Transform3D(0.60479367, 0, 0.7963822, 0, 1, 0, -0.7963822, 0, 0.60479367, -1035.1455, 686, -298.69604)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=1420659790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=17719838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=1283463823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=560559487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=1149608169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=197934918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=112622952]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding/Cote" unique_id=1022440943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding/Cote" unique_id=767861995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding/Cote" unique_id=172372384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding/Cote" unique_id=495354030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=688691635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=1733792979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=1108259009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=1015735067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=1292188011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=2051603687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup3/GlassBuilding" unique_id=995986143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding/Cote2" unique_id=1619896215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding/Cote2" unique_id=582725318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding/Cote2" unique_id=1394895920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding/Cote2" unique_id=262391123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding2" type="MultiMeshInstance3D" parent="GlassGroup3" unique_id=1404206161]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -107, 686, -1309)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=745852334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=453249974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=1530355010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=198776139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=395683307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=1187266164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=1106114769]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2/Cote" unique_id=1290164871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2/Cote" unique_id=1339456994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2/Cote" unique_id=715045855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2/Cote" unique_id=1146476114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=338528166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=2059075002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=681971818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=1419017705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=1759594972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=1892345091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup3/GlassBuilding2" unique_id=444965842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2/Cote2" unique_id=1653307176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2/Cote2" unique_id=1543428541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2/Cote2" unique_id=1739610989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding2/Cote2" unique_id=439243679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding3" type="MultiMeshInstance3D" parent="GlassGroup3" unique_id=720617187]
+transform = Transform3D(0.59977806, 0, 0.8001665, 0, 1, 0, -0.8001665, 0, 0.59977806, -1555.1821, 686, 810.1306)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=999090348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=1637952474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=440640494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=1138525886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=1621103806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=951282449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=1498526897]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3/Cote" unique_id=397249366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3/Cote" unique_id=254347318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3/Cote" unique_id=506302466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3/Cote" unique_id=1166530649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=1024534972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=62407129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=914891024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=609956220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=915862543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=1571381716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup3/GlassBuilding3" unique_id=2060007063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3/Cote2" unique_id=1831617196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3/Cote2" unique_id=1400594568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3/Cote2" unique_id=417926007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding3/Cote2" unique_id=1080228428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding4" type="MultiMeshInstance3D" parent="GlassGroup3" unique_id=1603007575]
+transform = Transform3D(0.25205243, 0, 0.9677135, 0, 1, 0, -0.9677135, 0, 0.25205243, -3378.8135, 686, 1755.9746)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=1914371185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=659574994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=1544773868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=860018205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=530542276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=1868896914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=1302728572]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4/Cote" unique_id=266030741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4/Cote" unique_id=1262743891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4/Cote" unique_id=1089985787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4/Cote" unique_id=1632581723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=513675015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=1386066391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=1769901223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=1965199805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=982871851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=1838208702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup3/GlassBuilding4" unique_id=760185867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4/Cote2" unique_id=1772478900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4/Cote2" unique_id=580827353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4/Cote2" unique_id=276511635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup3/GlassBuilding4/Cote2" unique_id=1249662454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassGroup4" type="MultiMeshInstance3D" parent="." unique_id=896646962]
+transform = Transform3D(0.6010899, 0, 0.7991814, 0, 1, 0, -0.7991814, 0, 0.6010899, -4454.6934, 926.3948, 2730.5935)
+
+[node name="GlassBuilding" type="MultiMeshInstance3D" parent="GlassGroup4" unique_id=1789392737]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -1206, 799, -83)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=1400446617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=427880483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=1997748202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=1012638616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=675428999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=275888189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=270378676]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding/Cote" unique_id=879359352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding/Cote" unique_id=1799552471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding/Cote" unique_id=1193207794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding/Cote" unique_id=982118532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=1299928267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=765122720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=1608170707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=509019774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=912046284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=1979565475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup4/GlassBuilding" unique_id=486330739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding/Cote2" unique_id=751940348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding/Cote2" unique_id=322033567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding/Cote2" unique_id=560810218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding/Cote2" unique_id=1538892223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding2" type="MultiMeshInstance3D" parent="GlassGroup4" unique_id=133465662]
+transform = Transform3D(0.70710677, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.70710677, -183, 776, -1213)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=1900015533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=290383483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=1800749410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=891673809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=953101873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=598135552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=847697722]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2/Cote" unique_id=1506274854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2/Cote" unique_id=589763939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2/Cote" unique_id=1948068474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2/Cote" unique_id=1884403064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=2099927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=542531284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=993848062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=528004642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=477777281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=972911788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup4/GlassBuilding2" unique_id=1662098404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2/Cote2" unique_id=1156018584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2/Cote2" unique_id=254601196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2/Cote2" unique_id=406930478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding2/Cote2" unique_id=787728270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding3" type="MultiMeshInstance3D" parent="GlassGroup4" unique_id=1381514352]
+transform = Transform3D(0.86602557, 0, 0.5000001, 0, 1, 0, -0.5000001, 0, 0.86602557, -2438, 911.15796, 553.00024)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=209452110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=2077452779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=502250665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=800759164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=269941970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=775579933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=1226971275]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3/Cote" unique_id=1697793224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3/Cote" unique_id=1932388080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3/Cote" unique_id=1880835289]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3/Cote" unique_id=1598033107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=1963863081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=1099464272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=994880741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=1647237843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=788027831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=557249452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup4/GlassBuilding3" unique_id=179446553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3/Cote2" unique_id=766093529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3/Cote2" unique_id=1664468393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3/Cote2" unique_id=1049191833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding3/Cote2" unique_id=1943825186]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding4" type="MultiMeshInstance3D" parent="GlassGroup4" unique_id=2016809345]
+transform = Transform3D(0.7448131, 0, 0.6672742, 0, 1, 0, -0.6672742, 0, 0.7448131, -3719.1162, 587.53296, 1930.9204)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=65631443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=2129499710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=1669254245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=1056430925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=1001376173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=667207623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=1678996073]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4/Cote" unique_id=2105655978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4/Cote" unique_id=2114979718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4/Cote" unique_id=1812962903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4/Cote" unique_id=1501671582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=726451216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=975507556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=614113397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=951013576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=225705897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=1666532624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup4/GlassBuilding4" unique_id=2052761279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4/Cote2" unique_id=192286316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4/Cote2" unique_id=328105773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4/Cote2" unique_id=997021828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup4/GlassBuilding4/Cote2" unique_id=1823723636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassGroup5" type="MultiMeshInstance3D" parent="." unique_id=1292942640]
+transform = Transform3D(0.22828287, 0, 0.97359496, 0, 1, 0, -0.97359496, 0, 0.22828287, -3604.3518, -236.99976, 9117.677)
+
+[node name="GlassBuilding" type="MultiMeshInstance3D" parent="GlassGroup5" unique_id=832352169]
+transform = Transform3D(0.60479367, 0, 0.7963821, 0, 1, 0, -0.7963821, 0, 0.60479367, -1907.1982, 686, -643.8811)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1929407180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1087178650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1686718128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1240658515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=2104754579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1238758732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1269386578]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding/Cote" unique_id=1111524877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding/Cote" unique_id=727298143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding/Cote" unique_id=712921395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding/Cote" unique_id=900732300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=489842502]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1425700986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1332307158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1886739072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1555736204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=1333501468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup5/GlassBuilding" unique_id=285703382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding/Cote2" unique_id=658316129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding/Cote2" unique_id=1857105811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding/Cote2" unique_id=1850189544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding/Cote2" unique_id=107066932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding2" type="MultiMeshInstance3D" parent="GlassGroup5" unique_id=483071483]
+transform = Transform3D(0.86602545, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, 0.86602545, -107, 686, -1309)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=1172730358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=1445461059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=422099954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=546743221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=201969891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=1312673107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=1222185385]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2/Cote" unique_id=426382984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2/Cote" unique_id=1542400993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2/Cote" unique_id=178028137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2/Cote" unique_id=600519296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=1547283059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=1272585584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=97816055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=2096846652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=217047984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=1480895017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup5/GlassBuilding2" unique_id=1965986224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2/Cote2" unique_id=678819084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2/Cote2" unique_id=86681186]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2/Cote2" unique_id=1119711452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding2/Cote2" unique_id=599924399]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding3" type="MultiMeshInstance3D" parent="GlassGroup5" unique_id=1484156358]
+transform = Transform3D(0.30429906, 0, 0.9525767, 0, 1, 0, -0.9525767, 0, 0.30429906, -1611.0039, 686, 518.6118)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=2107900989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=1345296783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=1782021866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=1397294695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=2077639225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=1765332398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=1649585994]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3/Cote" unique_id=1333525063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3/Cote" unique_id=228768676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3/Cote" unique_id=1897733147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3/Cote" unique_id=879275457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=1059227927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=1068651731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=254515870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=253439973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=2000779154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=40667174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup5/GlassBuilding3" unique_id=1289477935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3/Cote2" unique_id=1873549339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3/Cote2" unique_id=922561187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3/Cote2" unique_id=2098017925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding3/Cote2" unique_id=1834980532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding4" type="MultiMeshInstance3D" parent="GlassGroup5" unique_id=1244667953]
+transform = Transform3D(0.75478965, 0, 0.6559668, 0, 1, 0, -0.6559668, 0, 0.75478965, -3166.3105, 686, 1631.7742)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=1433848895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=1267802385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=2043508186]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=866667739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=496450303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=1934405454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=779639902]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4/Cote" unique_id=1335245885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4/Cote" unique_id=1246931577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4/Cote" unique_id=733695382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4/Cote" unique_id=578839017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=1947907822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=25010839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=462025432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=150631808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=170376134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=871984729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup5/GlassBuilding4" unique_id=687084961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4/Cote2" unique_id=1295816844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4/Cote2" unique_id=1333982758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4/Cote2" unique_id=1228877358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup5/GlassBuilding4/Cote2" unique_id=1244248413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassGroup6" type="MultiMeshInstance3D" parent="." unique_id=1352062666]
+transform = Transform3D(0.059637316, 0, 0.9982202, 0, 1, 0, -0.9982202, 0, 0.059637316, -4897.162, 764.6726, 9188.067)
+
+[node name="GlassBuilding" type="MultiMeshInstance3D" parent="GlassGroup6" unique_id=1305297300]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -1206, 799, -83)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=3195734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=1607142433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=6200260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=575495975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=1929899107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=564997084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=808572452]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding/Cote" unique_id=909473226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding/Cote" unique_id=914603526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding/Cote" unique_id=2122439172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding/Cote" unique_id=1255916402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=393070556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=200537295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=278130144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=797576290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=2102016147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=929339869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup6/GlassBuilding" unique_id=1291417307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding/Cote2" unique_id=906558350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding/Cote2" unique_id=1779453132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding/Cote2" unique_id=532464159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding/Cote2" unique_id=993502683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding2" type="MultiMeshInstance3D" parent="GlassGroup6" unique_id=1374996006]
+transform = Transform3D(0.70710677, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.70710677, -183, 776, -1213)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=1096666207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=107451734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=298404704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=1185760710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=571182180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=2031579858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=732107315]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2/Cote" unique_id=2124239982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2/Cote" unique_id=751611185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2/Cote" unique_id=1678543157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2/Cote" unique_id=1663618074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=1385006919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=1287457972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=101703181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=982799192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=160197460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=1417310077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup6/GlassBuilding2" unique_id=277811943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2/Cote2" unique_id=1762097612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2/Cote2" unique_id=789502884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2/Cote2" unique_id=2027123379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding2/Cote2" unique_id=718729718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding3" type="MultiMeshInstance3D" parent="GlassGroup6" unique_id=685123619]
+transform = Transform3D(0.7931728, 0, 0.60899687, 0, 1, 0, -0.60899687, 0, 0.7931728, -2621.043, 911.1575, 746.09937)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=300380857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=1592371347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=229847978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=864975699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=650914239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=77182421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=1060540431]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3/Cote" unique_id=851851073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3/Cote" unique_id=414069494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3/Cote" unique_id=1300443232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3/Cote" unique_id=1467160804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=1231075589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=689649712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=1825949488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=876302196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=1487583766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=534483001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup6/GlassBuilding3" unique_id=334800050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3/Cote2" unique_id=537555388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3/Cote2" unique_id=1574026740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3/Cote2" unique_id=613986658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding3/Cote2" unique_id=571128557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="GlassBuilding4" type="MultiMeshInstance3D" parent="GlassGroup6" unique_id=1902505953]
+transform = Transform3D(0.7448131, 0, 0.6672742, 0, 1, 0, -0.6672742, 0, 0.7448131, -3719.1162, 587.53296, 1930.9204)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=2093544544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=493436446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=1498717031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, 0)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=336745833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=1476481443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=1484020825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, -286, -4)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=824795771]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4/Cote" unique_id=378972222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4/Cote" unique_id=1583721164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 0)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4/Cote" unique_id=2093791963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4/Cote" unique_id=801347195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 0)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=1822499214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=771633962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=1179375609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 572, 10)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=80275546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -317, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=1584596258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=1016111820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 286, 3)
+material_override = SubResource("StandardMaterial3D_q8eg3")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote2" type="MultiMeshInstance3D" parent="GlassGroup6/GlassBuilding4" unique_id=1762134256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 572, 4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4/Cote2" unique_id=168608073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -6, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4/Cote2" unique_id=378972497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 580, -302, 6)
+material_override = SubResource("StandardMaterial3D_hlin5")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4/Cote2" unique_id=1640820444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -6, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="GlassGroup6/GlassBuilding4/Cote2" unique_id=719393248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -612, -302, 6)
+material_override = SubResource("StandardMaterial3D_hyhbb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Building" type="MultiMeshInstance3D" parent="." unique_id=1518855989]
+transform = Transform3D(0.4862439, 0, 0.87382317, 0, 1, 0, -0.87382317, 0, 0.4862439, -1969.438, 447, 3610.5313)
+
+[node name="Top" type="MultiMeshInstance3D" parent="Building" unique_id=322235405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 587, 8)
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building/Top" unique_id=256050948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building/Top" unique_id=1489693125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building/Top" unique_id=1260304093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Mid" type="MultiMeshInstance3D" parent="Building" unique_id=567221442]
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building/Mid" unique_id=1172840235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building/Mid" unique_id=1684880109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building/Mid" unique_id=831583940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Building/Mid" unique_id=483682985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="Building/Mid" unique_id=1541341024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="Building/Mid" unique_id=331966045]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Bas" type="MultiMeshInstance3D" parent="Building" unique_id=19151078]
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building/Bas" unique_id=365801322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, -159, 0)
+material_override = SubResource("StandardMaterial3D_agolw")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building/Bas" unique_id=1579215967]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -159, 0)
+material_override = SubResource("StandardMaterial3D_yles7")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building/Bas" unique_id=279181684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, -159, 0)
+material_override = SubResource("StandardMaterial3D_ibljb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="Building" unique_id=1583495796]
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building/Cote" unique_id=32952776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, -159, 0)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Building/Cote" unique_id=1753728808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 142, 2)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="Building/Cote" unique_id=2062894055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 442, 4)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="Building/Cote" unique_id=1697406463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 731, 12)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="Building2" type="MultiMeshInstance3D" parent="." unique_id=1514389531]
+transform = Transform3D(0.4862439, 0, 0.87382317, 0, 1, 0, -0.87382317, 0, 0.4862439, -1969.438, 447, 3610.5313)
+
+[node name="Top" type="MultiMeshInstance3D" parent="Building2" unique_id=444333758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 587, 8)
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building2/Top" unique_id=1121327292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building2/Top" unique_id=1839906683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building2/Top" unique_id=15585709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Mid" type="MultiMeshInstance3D" parent="Building2" unique_id=368023671]
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building2/Mid" unique_id=607091714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building2/Mid" unique_id=57634272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building2/Mid" unique_id=1817907551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Building2/Mid" unique_id=1088751649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="Building2/Mid" unique_id=1317817493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="Building2/Mid" unique_id=413124877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Bas" type="MultiMeshInstance3D" parent="Building2" unique_id=1332866431]
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building2/Bas" unique_id=175841781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, -159, 0)
+material_override = SubResource("StandardMaterial3D_agolw")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building2/Bas" unique_id=1557563893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -159, 0)
+material_override = SubResource("StandardMaterial3D_yles7")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building2/Bas" unique_id=1681932120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, -159, 0)
+material_override = SubResource("StandardMaterial3D_ibljb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="Building2" unique_id=814656919]
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building2/Cote" unique_id=2072617568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, -159, 0)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Building2/Cote" unique_id=2040733338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 142, 2)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="Building2/Cote" unique_id=540632193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 442, 4)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="Building2/Cote" unique_id=407665860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 731, 12)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="Building3" type="MultiMeshInstance3D" parent="." unique_id=557342841]
+transform = Transform3D(0.4862439, 0, 0.87382317, 0, 1, 0, -0.87382317, 0, 0.4862439, -1969.438, 447, 3610.5313)
+
+[node name="Top" type="MultiMeshInstance3D" parent="Building3" unique_id=438716258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 587, 8)
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building3/Top" unique_id=468183547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building3/Top" unique_id=577473539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building3/Top" unique_id=629502484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Mid" type="MultiMeshInstance3D" parent="Building3" unique_id=1374075434]
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building3/Mid" unique_id=413827346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building3/Mid" unique_id=1097925987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building3/Mid" unique_id=1379523591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 141, 4)
+material_override = SubResource("StandardMaterial3D_f7b0s")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Building3/Mid" unique_id=2093359778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="Building3/Mid" unique_id=473249291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="Building3/Mid" unique_id=281655665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 440, 8)
+material_override = SubResource("StandardMaterial3D_dqb0a")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Bas" type="MultiMeshInstance3D" parent="Building3" unique_id=1367198742]
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Building3/Bas" unique_id=836488044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -302, -159, 0)
+material_override = SubResource("StandardMaterial3D_agolw")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Building3/Bas" unique_id=1047159815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -159, 0)
+material_override = SubResource("StandardMaterial3D_yles7")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building3/Bas" unique_id=735481365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, -159, 0)
+material_override = SubResource("StandardMaterial3D_ibljb")
+mesh = SubResource("QuadMesh_obbxu")
+
+[node name="Cote" type="MultiMeshInstance3D" parent="Building3" unique_id=1952052620]
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Building3/Cote" unique_id=477846087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, -159, 0)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Building3/Cote" unique_id=2081292849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 142, 2)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="Building3/Cote" unique_id=218685476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 442, 4)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="Building3/Cote" unique_id=1029474526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 547, 731, 12)
+material_override = SubResource("StandardMaterial3D_8y5tq")
+mesh = SubResource("QuadMesh_k0m58")
+
+[node name="Temple" type="Node3D" parent="." unique_id=492398523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3729)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Temple" unique_id=1662956363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -202.5, 23.5, -903.5)
+size = Vector3(384, 48, 1710)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Temple" unique_id=600262843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -738, 99.70911, -903.5)
+size = Vector3(313, 132.41821, 1710)
+
+[node name="Escalier" type="CSGPolygon3D" parent="Temple" unique_id=1363022347]
+transform = Transform3D(17, 0, 0, 0, 17, 0, 0, 0, 17, -378, 47, -43)
+polygon = PackedVector2Array(-12, 0, -12, 7, 1, 0, 1, 0)
+depth = 100.0
+
+[node name="Escalier2" type="CSGPolygon3D" parent="Temple" unique_id=1632370167]
+transform = Transform3D(-17, 0, 1.4861872e-06, 0, 17, 0, -1.4861872e-06, 0, -17, -1099, 47, -1751)
+polygon = PackedVector2Array(-12, 0, -12, 7, 1, 0, 1, 0)
+depth = 100.0
+
+[node name="Pillar" type="CSGBox3D" parent="Temple" unique_id=1169663772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -738, 391.5, -350.5)
+size = Vector3(120, 452, 97)
+
+[node name="Pillar2" type="CSGBox3D" parent="Temple" unique_id=1588464985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -738, 391.5, -737.5)
+size = Vector3(120, 452, 97)
+
+[node name="Pillar3" type="CSGBox3D" parent="Temple" unique_id=365838506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -738, 391.5, -1109.5)
+size = Vector3(120, 452, 97)
+
+[node name="Pillar4" type="CSGBox3D" parent="Temple" unique_id=628094218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -738, 391.5, -1496.5)
+size = Vector3(120, 452, 97)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Temple" unique_id=76063598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -738, 681.7091, -903.5)
+size = Vector3(275, 132.41821, 1463)
+
+[node name="Camera3D" type="Camera3D" parent="Temple" unique_id=1376985780]
+transform = Transform3D(0.9143245, 0, -0.40498218, 0, 1, 0, 0.40498218, 0, 0.9143245, -76.46408, 90.64111, -82.37427)
+far = 16000.0

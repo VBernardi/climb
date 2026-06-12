@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dsyb7w368mys"]
+
+[ext_resource type="Script" uid="uid://bg46imxfibm16" path="res://scripts/trait_chute.gd" id="1_sny61"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_6jchk"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[node name="trait" type="CharacterBody3D" unique_id=1107937221]
+script = ExtResource("1_sny61")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=884505050]
+transform = Transform3D(0.22583069, -0.9402503, 0.25481337, 0.8752637, 0.08100261, -0.4768143, 0.4276842, 0.33070818, 0.84125984, 0, 0.45, -0.24)
+size = Vector3(0.5986328, 1, 0.6230469)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGBox3D" unique_id=1970193396]
+transform = Transform3D(1, 0, 0, 0, 0.9608856, -0.27694574, 0, 0.27694574, 0.9608856, 0, 0.9022651, 0.25720668)
+size = Vector3(0.7402344, 0.3154297, 0.13452148)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1696886066]
+transform = Transform3D(0.2740569, -0.8664834, 0.41725257, 0.95387733, 0.30018, -0.0031533523, -0.12251857, 0.39887202, 0.9087852, -1.7956725, 0.835726, 0.5758083)
+texture = SubResource("ViewportTexture_6jchk")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=1078420453]
+size = Vector2i(321, 114)
+
+[node name="Label" type="Label" parent="Sprite3D/SubViewport" unique_id=313906027]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.5
+offset_right = 65.5
+offset_bottom = 42.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 25
+text = "TROP NUL"

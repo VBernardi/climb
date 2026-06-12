@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bhqudfixefudt"]
+
+[ext_resource type="Script" uid="uid://bdqx0qx5q147" path="res://scripts/player.gd" id="1_3vyb7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u8vuu"]
+size = Vector3(0.6230469, 1.8208008, 0.63305664)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3vyb7"]
+albedo_color = Color(0, 1, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3vyb7"]
+size = Vector3(2.2731934, 4.192383, 2.515625)
+
+[node name="Player" type="CharacterBody3D" unique_id=219675862 groups=["player"]]
+script = ExtResource("1_3vyb7")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=865419118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+size = Vector3(0.5986328, 1, 0.6230469)
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="CSGBox3D" unique_id=481561226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96608925, 0)
+radius = 0.34794354
+radial_segments = 6
+rings = 5
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=704927304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("BoxShape3D_u8vuu")
+
+[node name="arm" type="Node3D" parent="." unique_id=400369090]
+
+[node name="Camera3D" type="Camera3D" parent="arm" unique_id=755136596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3889866, 4.7753296)
+
+[node name="arm_mesh" type="CSGBox3D" parent="arm" unique_id=1212836645]
+transform = Transform3D(1, 0, 0, 0, 0.10149041, -0.9948365, 0, 0.9948365, 0.10149041, 0.6970577, 1.6597496, -0.05918789)
+size = Vector3(0.47607422, 0.4873047, 1.6962891)
+
+[node name="RayCast3D" type="RayCast3D" parent="arm/arm_mesh" unique_id=763338360]
+transform = Transform3D(1, 0, 0, 0, -0.9818386, 0.18972984, 0, -0.18972984, -0.9818386, -0.683, -0.30130583, -0.55473244)
+target_position = Vector3(0, 2, 0)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="arm/arm_mesh/RayCast3D" unique_id=128102049]
+transform = Transform3D(1, 0, 0, 0, 0.99999803, 0, 0, 0, 0.99999803, 0, 0, 0)
+size = Vector3(0.053710938, 2.518921, 0.10839844)
+material = SubResource("StandardMaterial3D_3vyb7")
+
+[node name="Area3D" type="Area3D" parent="arm/arm_mesh" unique_id=1095626091]
+transform = Transform3D(1, 0, 0, 0, 0.10149042, 0.9948366, 0, -0.9948366, 0.10149042, -0.6970577, -0.34160864, 1.6335144)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="arm/arm_mesh/Area3D" unique_id=2009719932]
+transform = Transform3D(1, 0, 0, 0, 0.9946037, 0.10374734, 0, -0.10374734, 0.9946037, 0.7019477, 1.6546761, 0.18788995)
+shape = SubResource("BoxShape3D_3vyb7")
+
+[connection signal="body_entered" from="arm/arm_mesh/Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="arm/arm_mesh/Area3D" to="." method="_on_area_3d_body_exited"]

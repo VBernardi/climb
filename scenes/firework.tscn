@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b02mk4ot3g08v"]
+
+[ext_resource type="Script" uid="uid://bdng6ocuypgw3" path="res://scripts/firework.gd" id="1_rhpnd"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_87uty"]
+direction = Vector3(0, -1, 0)
+spread = 10.0
+initial_velocity_max = 5.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rhpnd"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+vertex_color_use_as_albedo = true
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_fyjda"]
+material = SubResource("StandardMaterial3D_rhpnd")
+
+[node name="firework" type="RigidBody3D" unique_id=1119138784]
+script = ExtResource("1_rhpnd")
+
+[node name="rocket" type="GPUParticles3D" parent="." unique_id=567472001]
+amount = 10
+lifetime = 0.3
+process_material = SubResource("ParticleProcessMaterial_87uty")
+draw_pass_1 = SubResource("QuadMesh_fyjda")

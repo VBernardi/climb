@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bc142a6kakrnt"]
+
+[ext_resource type="Texture2D" uid="uid://de4ydocs4ye11" path="res://img/test2/GRYDIRT2.JPG" id="1_er38x"]
+
+[resource]
+albedo_color = Color(0.78235406, 0.73255324, 0.53957504, 1)
+albedo_texture = ExtResource("1_er38x")
+uv1_scale = Vector3(0.06, 0.06, 0.06)
+uv1_offset = Vector3(0.225, 0.595, 0.55)
+uv1_triplanar = true
+texture_filter = 0

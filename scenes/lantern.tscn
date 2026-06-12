@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://ccginvlius71c"]
+
+[ext_resource type="Texture2D" uid="uid://cqlrbu43k7h4g" path="res://img/test2/FIRE01.png" id="1_hhuhv"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_jqqsp"]
+direction = Vector3(0, 1, 0)
+initial_velocity_max = 5.0
+gravity = Vector3(0, 9.8, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uxgnm"]
+render_priority = 1
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_hhuhv")
+emission_enabled = true
+emission = Color(0.98001105, 0.12807798, 0, 1)
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_hhuhv"]
+material = SubResource("StandardMaterial3D_uxgnm")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_hhuhv"]
+direction = Vector3(0, 2, 0)
+spread = 92.571
+initial_velocity_max = 4.0
+gravity = Vector3(0, 9.8, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhuhv"]
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_hhuhv")
+emission_enabled = true
+emission = Color(0.6814363, 0.50074095, 0, 1)
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_uxgnm"]
+material = SubResource("StandardMaterial3D_hhuhv")
+
+[node name="lantern" type="Node3D" unique_id=1196763984]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=213820975]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
+
+[node name="CSGTorus3D" type="CSGTorus3D" parent="CSGBox3D" unique_id=735963793]
+transform = Transform3D(0.8, 0, 0, 0, -3.4969112e-08, -0.8, 0, 0.8, -3.4969112e-08, 0, 0.4913457, 0)
+inner_radius = 0.3136001
+outer_radius = 0.52420944
+sides = 4
+smooth_faces = false
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGBox3D/CSGTorus3D" unique_id=289163331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6412078e-08, 0.3102315)
+operation = 2
+size = Vector3(0.7548828, 0.748291, 0.4119873)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGBox3D" unique_id=1372956181]
+operation = 2
+size = Vector3(0.7548828, 0.748291, 1)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGBox3D" unique_id=367077448]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+operation = 2
+size = Vector3(0.7548828, 0.748291, 1.0388184)
+
+[node name="fire" type="GPUParticles3D" parent="." unique_id=1584541646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6900125, 0)
+amount = 20
+lifetime = 0.25
+process_material = SubResource("ParticleProcessMaterial_jqqsp")
+draw_pass_1 = SubResource("QuadMesh_hhuhv")
+
+[node name="fire2" type="GPUParticles3D" parent="." unique_id=1297842684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.7271159, 0)
+amount = 40
+lifetime = 0.6
+process_material = SubResource("ParticleProcessMaterial_hhuhv")
+draw_pass_1 = SubResource("QuadMesh_uxgnm")
