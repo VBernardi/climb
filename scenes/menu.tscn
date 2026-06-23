@@ -14,7 +14,7 @@
 [ext_resource type="Shader" uid="uid://br8hvyr85tstp" path="res://material/pause.gdshader" id="13_6cdou"]
 [ext_resource type="Texture2D" uid="uid://m1kybkp7h101" path="res://img/test2/CarvedMarble(1).jpg" id="13_7jp70"]
 [ext_resource type="Texture2D" uid="uid://de4ydocs4ye11" path="res://img/test2/GRYDIRT2.JPG" id="14_7jp70"]
-[ext_resource type="Texture2D" uid="uid://bm6gtnu713m3r" path="res://img/rogland_clear_night.jpg" id="14_i42df"]
+[ext_resource type="Texture2D" uid="uid://bo5manpolgrxn" path="res://img/rogland_clear_night.jpg" id="14_i42df"]
 [ext_resource type="PackedScene" uid="uid://cpuubauricbhl" path="res://scenes/triangle.tscn" id="14_mxgkd"]
 [ext_resource type="Texture2D" uid="uid://cco12edqrgnt5" path="res://img/fr_b.png" id="16_3dmrc"]
 [ext_resource type="Texture2D" uid="uid://bbgjuddnehx5c" path="res://img/en.png" id="17_3dmrc"]
@@ -1081,11 +1081,11 @@ theme_override_font_sizes/font_size = 30
 text = "Plein ecran"
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=340944975]
-transform = Transform3D(0.08194624, 0.048501126, 0.99545586, -0.0039791684, 0.9988231, -0.04833761, -0.9966287, -1.0481224e-09, 0.082042806, 1.1284189, 7.4036493, -3.3047075)
+transform = Transform3D(0.082015246, 0.02591525, 0.99629414, -0.00212616, 0.99966425, -0.025827877, -0.9966288, -1.0481225e-09, 0.08204281, 1.1284189, 7.4036493, -3.3047075)
 texture = SubResource("ViewportTexture_6cdou")
 
 [node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=732684053]
-size = Vector2i(1110, 1113)
+size = Vector2i(1110, 1240)
 
 [node name="credit_label" type="Label" parent="Sprite3D/SubViewport" unique_id=924928650]
 anchors_preset = 8
@@ -1110,7 +1110,8 @@ Pixabay
 
 Musique : Pouet 
 
-Textures : TextureTown"
+Textures : TextureTown
+Ciel : Poly Haven"
 horizontal_alignment = 1
 
 [connection signal="pressed" from="HBoxContainer/Start" to="." method="_on_start_pressed"]

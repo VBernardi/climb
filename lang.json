@@ -3,7 +3,7 @@
 		"start" : "Commencer",
 		"quit" : "Quitter",
 		"credit" : "Credits",
-		"credit_detail" : "Credits\n\nJeu : Pouet\n\nSons : Playable Workshop,\nPixabay\n\nMusique : Pouet \n\nTextures : TextureTown",
+		"credit_detail" : "Credits\n\nJeu : Pouet\n\nSons : Playable Workshop,\nPixabay\n\nMusique : Pouet \n\nTextures : TextureTown\nCiel : Poly Haven",
 		"full_screen" : "Plein Ecran",
 		"window_screen" : "Fenetré",
 		
@@ -46,7 +46,7 @@
 		"start" : "Start",
 		"quit" : "Quit",
 		"credit" : "Credits",
-		"credit_detail" : "Credits\n\nGame : Pouet\n\nSounds : Playable Workshop,\nPixabay\n\nMusic : Pouet \n\nTextures : TextureTown",
+		"credit_detail" : "Credits\n\nGame : Pouet\n\nSounds : Playable Workshop,\nPixabay\n\nMusic : Pouet \n\nTextures : TextureTown\nSky : Poly Haven",
 		"full_screen" : "Full Screen",
 		"window_screen" : "Window Screen",
 		
