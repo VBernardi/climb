@@ -162,11 +162,13 @@ script = ExtResource("1_yqcrn")
 
 [node name="body" type="CSGBox3D" parent="." unique_id=884505050]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+layers = 512
 size = Vector3(0.5986328, 1, 0.6230469)
 material = SubResource("StandardMaterial3D_u1wel")
 
 [node name="head" type="CSGTorus3D" parent="body" unique_id=245354493]
-transform = Transform3D(0.868291, -0.012162404, 0.49590567, 0.49594906, 0.00066970935, -0.86835146, 0.010229133, 0.9999249, 0.0066134445, 0, 0.94493365, 0.013040304)
+transform = Transform3D(0.868291, -0.012162404, 0.49590567, 0.49594906, 0.0006697093, -0.86835146, 0.010229133, 0.99992484, 0.0066134445, 0, 0.94493365, 0.013040304)
+layers = 512
 inner_radius = 0.22255921
 outer_radius = 0.41786483
 sides = 3
@@ -187,6 +189,7 @@ shape = SubResource("BoxShape3D_6jchk")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=1696886066]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013798118, 2.4421644, 0)
+layers = 512
 billboard = 1
 texture = SubResource("ViewportTexture_6jchk")
 
@@ -211,10 +214,12 @@ libraries/ = SubResource("AnimationLibrary_h7xi0")
 [node name="instrument" type="CSGBox3D" parent="." unique_id=2113256260]
 transform = Transform3D(1, 0, 0, 0, 0.98278725, -0.18474042, 0, 0.18474042, 0.9827873, -5.9604645e-08, 0.77330387, 0.8935999)
 visible = false
+layers = 512
 size = Vector3(0.095947266, 0.13256836, 0.74902344)
 
 [node name="CSGTorus3D" type="CSGTorus3D" parent="instrument" unique_id=874818615]
 transform = Transform3D(0.8668097, -2.1796208e-08, -0.49863905, -0.49863905, -3.7889457e-08, -0.8668097, 0, 1, -4.371139e-08, 0, 0, 0.3619628)
+layers = 512
 inner_radius = 0.059160225
 outer_radius = 0.16934617
 sides = 3
@@ -223,22 +228,27 @@ smooth_faces = false
 
 [node name="CSGBox3D" type="CSGBox3D" parent="instrument" unique_id=1180586342]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06642127, 0.023217559)
+layers = 512
 size = Vector3(0.018554688, 0.1015625, 0.01977539)
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="instrument" unique_id=32793463]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06642127, -0.03347063)
+layers = 512
 size = Vector3(0.018554688, 0.1015625, 0.01977539)
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="instrument" unique_id=815726767]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06642127, -0.086610675)
+layers = 512
 size = Vector3(0.018554688, 0.1015625, 0.01977539)
 
 [node name="CSGBox3D4" type="CSGBox3D" parent="instrument" unique_id=1526890162]
 transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, -0.99999994, 0, 0.99999994, -4.3711385e-08, 0, 0.044667125, -0.40590036)
+layers = 512
 size = Vector3(0.018554688, 0.06738281, 0.011474609)
 
 [node name="CSGTorus3D2" type="CSGTorus3D" parent="instrument" unique_id=1310038433]
 transform = Transform3D(0.8676787, -2.1730044e-08, -0.4971255, -0.4971255, -3.792744e-08, -0.8676787, -1.3869235e-15, 1, -4.371139e-08, 0, 0.039811015, -0.44437587)
+layers = 512
 inner_radius = 0.008307285
 outer_radius = 0.03455508
 sides = 3

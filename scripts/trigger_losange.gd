@@ -12,6 +12,8 @@ extends Node3D
 @onready var player: CharacterBody3D = $"../Player"
 @onready var firework_launcher: Node3D = $"../fireworkLauncher"
 
+@onready var occluder: OccluderInstance3D = $"../OccluderInstance3D"
+
 var losange_spawn : bool = false
 var triangle_spawn : bool = false
 var bar_fall : bool = false
@@ -37,6 +39,7 @@ func _process(delta: float) -> void:
 			player.play_musique()
 			await get_tree().create_timer(1).timeout
 			box.queue_free()
+			occluder.visible = false
 			
 			await get_tree().create_timer(3).timeout
 			player.know_the_way = true

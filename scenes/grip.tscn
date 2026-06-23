@@ -39,12 +39,14 @@ size = Vector3(0.9589844, 0.9111328, 0.22460938)
 
 [node name="CSGTorus3D" type="MeshInstance3D" parent="." unique_id=1298317162]
 transform = Transform3D(0.4759124, 3.92437e-09, 0.15332119, 0.15332119, -2.4979194e-08, -0.4759124, 3.92437e-09, 0.5, -2.4979194e-08, 0, 0, 0)
+layers = 512
 material_override = ExtResource("1_i6j3i")
 mesh = SubResource("ArrayMesh_ex8fi")
 
 [node name="yellowcircle" type="MeshInstance3D" parent="." unique_id=1372204889]
 transform = Transform3D(0.43126127, 3.004665e-09, 0.25300935, 0.25300935, -1.105939e-08, -0.43126127, 3.004665e-09, 0.5, -1.105939e-08, 0, 0, 0)
 visible = false
+layers = 512
 mesh = SubResource("ArrayMesh_fsbnl")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1834883774 groups=["prise"]]

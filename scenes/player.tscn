@@ -122,6 +122,7 @@ text = "4"
 
 [node name="SpriteTuto" type="Sprite3D" parent="." unique_id=1739812786]
 transform = Transform3D(1, 0, 0, 0, 0.4673591, 0.88406765, 0, -0.88406765, 0.4673591, 0, 0.3026433, -2.019)
+layers = 512
 modulate = Color(1, 0.5058824, 0.41568628, 1)
 texture = SubResource("ViewportTexture_3vyb7")
 

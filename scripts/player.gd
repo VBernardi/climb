@@ -75,6 +75,7 @@ func _ready():
 	label_tuto.text = Sauvegarde.get_text("tuto_1")
 	
 	label_picot.text = ""	
+	Sauvegarde.know_the_way = false #DANGER
 	if Sauvegarde.know_the_way:
 		know_the_way = true
 		sprite_tuto.visible = false
