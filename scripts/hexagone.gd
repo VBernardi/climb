@@ -3,13 +3,13 @@ extends CharacterBody3D
 @onready var triangle: CharacterBody3D = $"../3/Path3D/PathFollow3D/triangle"
 
 var dialog_ind = 0
-var dialog = [ 	"TU ES ARRIVE JUSQU'ICI!",
-				"AS TOI LA GLOIRE \nET LA RICHESSE",
-				"PROFITE DE CET ENDROIT \nPRIVILEGIE",
-				"VA DONC VOIR \nTES NOUVEAUX AMIS"
-]
+var dialog = [ ]
 var player : CharacterBody3D
 
+func _ready() -> void:
+	var l = Sauvegarde.get_text("hexagone")
+	dialog = [ l["1"], l["2"], l["3"], l["4"] ]
+	
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("clic_gauche") and player and player.is_in_dialog:
 		if dialog_ind < 4:

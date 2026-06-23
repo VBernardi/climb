@@ -1,0 +1,87 @@
+{
+	"fr": {
+		"start" : "Commencer",
+		"quit" : "Quitter",
+		"credit" : "Credits",
+		"credit_detail" : "Credits\n\nJeu : Pouet\n\nSons : Playable Workshop,\nPixabay\n\nMusique : Pouet \n\nTextures : TextureTown",
+		"full_screen" : "Plein Ecran",
+		"window_screen" : "Fenetré",
+		
+		"resume": "Continuer",
+		"restart": "Recommencer",
+		"menu": "Menu",
+		
+		"tuto_1" : "Scroll Avant : Avancer, Clic Gauche : Attraper une prise",
+		"tuto_2" : "Clic Droit : Poser une Prise, Clic Molette : Lacher une prise\nLe nombre de prise posédée est affiché en bas à gauche",
+		"tuto_3" : "Z pour Avancer, Q pour aller à Gauche, S pour Reculer, \nD pour aller à Droite, Espace pour Sauter",
+		"losange": {
+				"1" : "TU MONTE LA HAUT ?",
+				"2" : "QUEL IDEE, \nPOURQUOI ?",
+				"3" : "BHA \n TU AS L'AIR DETERMINE \nTIENS PRENDS CA",
+				"4" : "BONNE CONTINUATION\n JE SUPPOSE",
+		},
+		"losange_hi" : "SALUT",
+		"triangle": {
+				"1" : "ELLE EST SYMPA \nCETTE MONTAGNE",
+				"2" : "AH TU MONTES PAR LA ?\n QUELLE IDEE",
+				"3" : "C'EST BIEN PLUS SYMPA \nDE CONTINUER PAR LA\nTU DEVRAIS ESSAYER",
+				"4" : "JE VAIS ME POSER \nUN MOMENT \nPOUR SOUFFLER UN PEU",
+				"5" : "OH \nTU ES REVENU",
+				"6" : "SUIS MOI"
+		},
+		"hexagone" :{
+				"1" : "TU ES ARRIVE JUSQU'ICI!",
+				"2" : "AS TOI LA GLOIRE \nET LA RICHESSE",
+				"3" : "PROFITE DE CET ENDROIT \nPRIVILEGIE",
+				"4" : "VA DONC VOIR \nTES NOUVEAUX AMIS"
+		},
+		"trait" : {
+				"1" : "ON VOIT \nMEME PAS LE FOND",
+				"2" : "PAS DE NOUVELLE \nDE L'autre"
+		},
+		"trait_hi" : "TROP NUL"
+		
+	},
+	"en":{
+		"start" : "Start",
+		"quit" : "Quit",
+		"credit" : "Credits",
+		"credit_detail" : "Credits\n\nGame : Pouet\n\nSounds : Playable Workshop,\nPixabay\n\nMusic : Pouet \n\nTextures : TextureTown",
+		"full_screen" : "Full Screen",
+		"window_screen" : "Window Screen",
+		
+		"resume": "Resume",
+		"restart": "Restart",
+		"menu": "Menu",
+		
+		"tuto_1" : "Scroll Forward: Move Forward, Left Click: Catch a Hold",
+		"tuto_2" : "Right Click : Set up a Hold, Middle Click : Drop from a Hold\nThe number of possed Hold is displayed at the bottom left",
+		"tuto_3" : "W to move Forward, A to go Left, S to go Backward, \nD to go Right, Space to Jump",
+		"losange": {
+				"1" : "YOU CLIMB ?",
+				"2" : "WHAT AN IDEA \nWHY ?",
+				"3" : "WELL \nYOU LOOK DETERMINED\nTAKE THAT",
+				"4" : "HAPPY CLIMBING\n I GUESS",
+		},
+		"losange_hi" : "HEY",
+		"triangle": {
+				"1" : "IT IS REALLY \nA NICE MOUNTAIN",
+				"2" : "OH YOU CLIMB THIS WAY ?\n STRANGE IDEA",
+				"3" : "IT'S MORE FUN \nTO GO THIS WAY\nYOU SHOULD TRY",
+				"4" : "I WILL SIT HERE \nFOR A MOMENT \nTO CATCH MY BREATH",
+				"5" : "OH \nYOU CAME BACK",
+				"6" : "FOLLOW ME"
+		},
+		"hexagone" :{
+				"1" : "YOU MADE IT THIS FAR !",
+				"2" : "FAME AND WEALTH \nIS ALL YOURS",
+				"3" : "ENJOY THIS PRIVILEGED \n PLACE",
+				"4" : "WHY DON'T YOU GO SEE \nYOUR NEW FRIENDS"
+		},
+		"trait" : {
+				"1" : "WE CAN'T \nEVEN SEE THE BOTTOM",
+				"2" : "NO NEWS \nFROM THE Other"
+		},
+		"trait_hi" : "SO LAME"
+	}
+}

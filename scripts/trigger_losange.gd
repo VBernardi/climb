@@ -2,7 +2,6 @@ extends Node3D
 @onready var box: Node3D = $"../BOX"
 
 @onready var area_3d_trigger: Area3D = $Area3DTrigger
-@onready var losange: CharacterBody3D = $losange
 @onready var path_follow_losange: PathFollow3D = $Path3D/PathFollow3D
 
 @onready var triangle: CharacterBody3D = $"../3/Path3D/PathFollow3D/triangle"
@@ -19,7 +18,6 @@ var bar_fall : bool = false
 var one_time : bool = true
 
 func _ready() -> void:
-	remove_child( losange )
 	
 	if Sauvegarde.know_the_way:
 		box.queue_free()
@@ -44,8 +42,8 @@ func _process(delta: float) -> void:
 			player.know_the_way = true
 			Sauvegarde.know_the_way = true
 			player.sprite_tuto.visible = true
-			player.label_tuto.text = 	"Z pour Avancer, Q pour aller à Gauche, S pour Reculer, \n
-										D pour aller à Droite, Espace pour Sauter"
+			player.label_tuto.text = Sauvegarde.get_text("tuto_3")
+			
 			await get_tree().create_timer(14.5).timeout
 			firework_launcher.timer.start()
 			

@@ -11,19 +11,16 @@ var speed_given: bool = false
 var has_started : bool = false
 
 var dialog_ind = 0
-var dialog = [ 	"ELLE EST SYMPA \nCETTE MONTAGNE",
-				"AH TU MONTES PAR LA ?\n QUELLE IDEE",
-				"C'EST BIEN PLUS SYMPA \nDE CONTINUER PAR LA\nTU DEVRAIS ESSAYER",
-				"JE VAIS ME POSER \nUN MOMENT \nPOUR SOUFFLER UN PEU",
-				"OH \nTU ES REVENU",
-				"SUIS MOI"
-]
+var dialog = [ ]
 var player : CharacterBody3D
 var can_show_the_way : bool = false
 var say_follow_me : bool = false
 
 var player_near:bool = false # special pour eviter les pb
 
+func _ready() -> void:
+	var l = Sauvegarde.get_text("triangle")
+	dialog = [ l["1"], l["2"], l["3"], l["4"], l["5"], l["6"] ]
 
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("clic_gauche") and not is_lone_musician and player_near:

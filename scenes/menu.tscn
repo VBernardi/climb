@@ -16,6 +16,8 @@
 [ext_resource type="Texture2D" uid="uid://de4ydocs4ye11" path="res://img/test2/GRYDIRT2.JPG" id="14_7jp70"]
 [ext_resource type="Texture2D" uid="uid://bm6gtnu713m3r" path="res://img/rogland_clear_night.jpg" id="14_i42df"]
 [ext_resource type="PackedScene" uid="uid://cpuubauricbhl" path="res://scenes/triangle.tscn" id="14_mxgkd"]
+[ext_resource type="Texture2D" uid="uid://cco12edqrgnt5" path="res://img/fr_b.png" id="16_3dmrc"]
+[ext_resource type="Texture2D" uid="uid://bbgjuddnehx5c" path="res://img/en.png" id="17_3dmrc"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_7jp70"]
 panorama = ExtResource("14_i42df")
@@ -94,6 +96,11 @@ emission_texture = ExtResource("12_i42df")
 material = SubResource("StandardMaterial3D_7jp70")
 size = Vector2(5, 2.5)
 
+[sub_resource type="QuadMesh" id="QuadMesh_3dmrc"]
+material = SubResource("StandardMaterial3D_7jp70")
+flip_faces = true
+size = Vector2(5, 2.5)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mxgkd"]
 albedo_color = Color(0.940441, 0.95469815, 0.95984524, 1)
 albedo_texture = ExtResource("13_7jp70")
@@ -110,6 +117,7 @@ viewport_path = NodePath("Sprite3D/SubViewport")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mxgkd"]
 texture = ExtResource("14_7jp70")
+texture_margin_left = 117.0
 modulate_color = Color(0.21768793, 0.19432282, 0.106170125, 1)
 
 [node name="Menu" type="Node3D" unique_id=1064277368]
@@ -965,15 +973,26 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.50
 transform = Transform3D(-0.8448849, -0.06828018, 0.5305728, -0.013883759, 0.9942856, 0.10584749, -0.5347682, 0.0820626, -0.84100455, 12.470481, 2.312337, 0.3884548)
 
 [node name="Camera3D_KTW" type="Camera3D" parent="." unique_id=542867699]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 26.693396, 0)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.13527632, 26.693396, 0)
 
-[node name="BackgroundKTW" type="MeshInstance3D" parent="." unique_id=897194711]
+[node name="BG_KTW" type="Node3D" parent="." unique_id=2076008015]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.8358295, 26.8571, 0.00837028)
+
+[node name="BackgroundKTW" type="MeshInstance3D" parent="BG_KTW" unique_id=897194711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
 mesh = SubResource("QuadMesh_6cdou")
 
-[node name="CSGBox3D" type="CSGBox3D" parent="BackgroundKTW" unique_id=678981884]
-transform = Transform3D(0.03987018, 0, 0.99920493, 0, 1, 0, -0.99920493, 0, 0.03987018, -7.1054274e-15, -1.8275871, 0.40014648)
-size = Vector3(2.545166, 1, 6.263672)
+[node name="BackgroundKTW2" type="MeshInstance3D" parent="BG_KTW" unique_id=655433911]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5, -0.1, -2.3841858e-07)
+mesh = SubResource("QuadMesh_3dmrc")
+
+[node name="BackgroundKTW3" type="MeshInstance3D" parent="BG_KTW" unique_id=910162229]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5, -0.1, 2.3841858e-07)
+mesh = SubResource("QuadMesh_3dmrc")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="BG_KTW" unique_id=678981884]
+transform = Transform3D(0.03987018, 0, 0.99920493, 0, 1, 0, -0.99920493, 0, 0.03987018, 0, -1.8275871, 0.40014648)
+size = Vector3(2.545166, 1, 16)
 material = SubResource("StandardMaterial3D_mxgkd")
 
 [node name="triangle" parent="." unique_id=1107937221 instance=ExtResource("14_mxgkd")]
@@ -986,10 +1005,10 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -380.5
-offset_top = -278.0
-offset_right = 106.5
-offset_bottom = -215.0
+offset_left = -455.0
+offset_top = -159.0
+offset_right = 399.0
+offset_bottom = -96.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_horizontal = 4
@@ -1010,29 +1029,65 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Quitter"
 
-[node name="Credit" type="Button" parent="." unique_id=1678492232]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -166.0
-offset_top = 365.0
-offset_right = 4.5
-offset_bottom = 428.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="i2" type="Button" parent="HBoxContainer" unique_id=1363635639]
+material = SubResource("ShaderMaterial_6cdou")
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "        "
+
+[node name="Credit" type="Button" parent="HBoxContainer" unique_id=1678492232]
+layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Credits"
+
+[node name="i3" type="Button" parent="HBoxContainer" unique_id=1912463808]
+material = SubResource("ShaderMaterial_6cdou")
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "       "
+
+[node name="fr" type="TextureButton" parent="HBoxContainer" unique_id=151038084]
+z_index = 1
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("16_3dmrc")
+
+[node name="i4" type="Button" parent="HBoxContainer" unique_id=448501036]
+material = SubResource("ShaderMaterial_6cdou")
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "  "
+
+[node name="en" type="TextureButton" parent="HBoxContainer" unique_id=733177303]
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("17_3dmrc")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="." unique_id=1520013053]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -84.5
+offset_top = -63.0
+offset_right = 84.5
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Screen" type="Button" parent="HBoxContainer2" unique_id=1175982664]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Plein ecran"
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=340944975]
 transform = Transform3D(0.08194624, 0.048501126, 0.99545586, -0.0039791684, 0.9988231, -0.04833761, -0.9966287, -1.0481224e-09, 0.082042806, 1.1284189, 7.4036493, -3.3047075)
 texture = SubResource("ViewportTexture_6cdou")
 
 [node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=732684053]
-size = Vector2i(1004, 1113)
+size = Vector2i(1110, 1113)
 
-[node name="Label" type="Label" parent="Sprite3D/SubViewport" unique_id=924928650]
+[node name="credit_label" type="Label" parent="Sprite3D/SubViewport" unique_id=924928650]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -1060,4 +1115,7 @@ horizontal_alignment = 1
 
 [connection signal="pressed" from="HBoxContainer/Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="HBoxContainer/Quit" to="." method="_on_quit_pressed"]
-[connection signal="pressed" from="Credit" to="." method="_on_credit_pressed"]
+[connection signal="pressed" from="HBoxContainer/Credit" to="." method="_on_credit_pressed"]
+[connection signal="pressed" from="HBoxContainer/fr" to="." method="_on_fr_pressed"]
+[connection signal="pressed" from="HBoxContainer/en" to="." method="_on_en_pressed"]
+[connection signal="pressed" from="HBoxContainer2/Screen" to="." method="_on_screen_pressed"]

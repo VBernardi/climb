@@ -7,13 +7,15 @@ extends Node3D
 var labels = []
 
 var dialog_ind = 0
-var dialog = [  "ON VOIT \nMEME PAS LE FOND",
-				"PAS DE NOUVELLE \nDE L'autre"
-]
+var dialog = [ ]
 var player : CharacterBody3D
 
 func _ready():
 	labels = [ label1, label2, label3, label4 ]
+	var l = Sauvegarde.get_text("trait")
+	dialog = [ l["1"], l["2"]]
+	for lab in labels:
+		lab.text = Sauvegarde.get_text("trait_hi")
 
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("clic_gauche") and player and player.is_in_dialog:

@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://ncinxexh6bg7"]
 
 [ext_resource type="Texture2D" uid="uid://bsdpm2avplm1i" path="res://img/test1/ROCK5.JPG" id="1_5bbxk"]
-[ext_resource type="Script" uid="uid://8bk11qfof20p" path="res://scripts/pique.gd" id="1_qdoq8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5bbxk"]
 albedo_color = Color(0.7469398, 0.48480004, 0.08403102, 1)
@@ -18,4 +17,3 @@ sides = 3
 ring_sides = 3
 smooth_faces = false
 material = SubResource("StandardMaterial3D_5bbxk")
-script = ExtResource("1_qdoq8")

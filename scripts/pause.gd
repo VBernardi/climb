@@ -1,9 +1,19 @@
 extends Control
 @onready var player: CharacterBody3D = $"../Player"
 
+# Buttons
+@onready var resume_but: Button = $ColorRect/PanelContainer/VBoxContainer/Resume
+@onready var restart: Button = $ColorRect/PanelContainer/VBoxContainer/Restart
+@onready var menu: Button = $ColorRect/PanelContainer/VBoxContainer/Menu
+
 func _ready() -> void:
 	hide()
 	$AnimationPlayer.play("RESET")
+	
+	resume_but.text = Sauvegarde.get_text("resume")
+	restart.text = Sauvegarde.get_text("restart")
+	menu.text = Sauvegarde.get_text("menu")
+	
 
 func resume():
 	get_tree().paused = false

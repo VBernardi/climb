@@ -72,7 +72,9 @@ func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	target_position = global_position
 	
-	label_picot.text = ""
+	label_tuto.text = Sauvegarde.get_text("tuto_1")
+	
+	label_picot.text = ""	
 	if Sauvegarde.know_the_way:
 		know_the_way = true
 		sprite_tuto.visible = false
@@ -98,16 +100,6 @@ func _input(event):
 					arm_mesh.rotation.y = rot_y
 				if rot_x > 0.6 and rot_x < 1.3:
 					arm_mesh.rotation.x = rot_x
-				
-			else:
-			 	#Rotation personnage
-				#rotate_y(-event.relative.x * 0.002)
-#
-				#pitch -= event.relative.y * 0.002
-				#pitch = clamp(pitch, deg_to_rad(-80), deg_to_rad(80))
-#
-				#arm.rotation.x = pitch
-				pass
 				
 		elif Input.is_action_just_pressed("ui_mol_haut"):
 			if not is_holding:	
@@ -136,9 +128,9 @@ func _input(event):
 					play_random_prise_sound( [0.85, 1.15], 1)
 					
 					var picot = picot.instantiate()
-					picot.global_position = marker_picot.global_position
 					picot.rotation.y = deg_to_rad(-90)
 					get_tree().current_scene.add_child(picot)
+					picot.global_position = marker_picot.global_position
 					
 					nb_picot -= 1
 					label_picot.text = str(nb_picot)
@@ -172,7 +164,7 @@ func _physics_process(delta: float) -> void:
 		if direction:
 			if one_time:
 				one_time = false
-				await get_tree().create_timer(2).timeout
+				await get_tree().create_timer(4).timeout
 				sprite_tuto.visible = false
 				label_picot.text = ""
 				
